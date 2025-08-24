@@ -1,0 +1,11 @@
+Flask==3.1.1
+flask-cors==6.0.0
+Flask-SQLAlchemy==3.1.1
+gunicorn==21.2.0
+pandas
+numpy
+openai
+openpyxl
+python-docx
+lxml
+pydantic
